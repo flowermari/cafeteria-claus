@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Claus Coffee: uma confeitaria com identidade visual inspirada no fundo do mar. Doces, salgados e bebidas temáticas em um ambiente que simula a calmaria de uma fenda oceânica.">
+    <meta name="theme-color" content="#0a192f">
+    <meta property="og:title" content="Claus Coffee - Confeitaria Subaquática">
+    <meta property="og:description" content="Doces, salgados e bebidas com identidade oceânica. Conheça o cardápio temático da Claus Coffee.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <title>Claus Coffee - Confeitaria Subaquática</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+
+    <!-- Fundo de animação das bolhas -->
+    <div class="background-bolhas" aria-hidden="true">
+        <div class="bolha"></div>
+        <div class="bolha"></div>
+        <div class="bolha"></div>
+        <div class="bolha"></div>
+        <div class="bolha"></div>
+        <div class="bolha"></div>
+    </div>
+
+    <!-- Cabeçalho de Navegação -->
+    <header>
+        <div class="logo">
+            <img src="img/logo-header.jpg" alt="Logo do Claus Coffee" width="100" height="100">
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menuPrincipal" aria-label="Abrir menu de navegação">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav id="menuPrincipal">
+            <ul role="tablist" aria-label="Seções do site">
+                <li><button class="nav-link active" role="tab" aria-selected="true" aria-controls="home" onclick="mudarSecao('home', this)">Home</button></li>
+                <li><button class="nav-link" role="tab" aria-selected="false" aria-controls="cardapio" onclick="mudarSecao('cardapio', this)">Cardápio</button></li>
+                <li><button class="nav-link" role="tab" aria-selected="false" aria-controls="avaliacoes" onclick="mudarSecao('avaliacoes', this)">Avaliações</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal">
+
+    <!-- Seção 1: Home / História -->
+    <section id="home" class="section active-section" role="tabpanel">
+        <h2>Nossa História Subaquática</h2>
+        <div class="home-container">
+            <div class="historia-texto">
+                <p>O <strong>Claus Coffee</strong> nasceu do desejo de unir a alta confeitaria com os mistérios das grandes profundezas marinas. Rompendo com o design tradicional de cafeterias urbanas, nosso ambiente simula o relevo e a calmaria de uma fenda oceânica.</p>
+                <p>Aqui, buscamos o equilíbrio perfeito entre a escuridão misteriosa do mar profundo e a clareza da luz que passa pelas barreiras de corais. Cada doce e salgado serve como uma homenagem à fauna e flora marítimas.</p>
+                <p>Navegue pelo nosso cardápio e descubra sabores artesanais meticulosamente decorados com conchas, pérolas e texturas que remetem à vida costeira e abissal.</p>
+            </div>
+
+              
+            <!-- GALERIA DA HOME COM IMAGENS (Substitua os nomes no src quando tiver as fotos) -->
+            <div class="galeria-fotos">
+                <div class="foto-container-img">
+                    <img src="img/local1.jpg" alt="Salão Abissal da Claus Coffee" class="foto-home" loading="lazy">
+                    <div class="foto-legenda"><h4>Salão Abissal</h4></div>
+                </div>
+                <div class="foto-container-img">
+                    <img src="img/local4.jpg" alt="Balcão de Conchas" class="foto-home" loading="lazy">
+                    <div class="foto-legenda"><h4>Balcão de Conchas</h4></div>
+                </div>
+                <div class="foto-container-img">
+                    <img src="img/local3.jpg" alt="Espaço Kids Espuma Oceânica" class="foto-home" loading="lazy">
+                    <div class="foto-legenda"><h4>Espaço Kids</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!-- Seção 2: Cardápio -->
+    <section id="cardapio" class="section" role="tabpanel">
+        <h2>Cardápio Temático</h2>
+        
+        <div class="abas-cardapio" role="tablist" aria-label="Categorias do cardápio">
+            <button class="btn-aba active-aba" role="tab" aria-selected="true" aria-controls="doces" onclick="mudarAba('doces', this)">🍰 Doces do Recife</button>
+            <button class="btn-aba" role="tab" aria-selected="false" aria-controls="salgados" onclick="mudarAba('salgados', this)">🥐 Salgados Costeiros</button>
+            <button class="btn-aba" role="tab" aria-selected="false" aria-controls="bebidas" onclick="mudarAba('bebidas', this)">☕ Bebidas das Marés</button>
+        </div>
+
+        <!-- DOCES TEMÁTICOS -->
+        <div id="doces" class="conteudo-aba active-conteudo" role="tabpanel">
+            <div class="item-cardapio">
+                <img src="img/doce1.jpg" alt="Macaron Pérola" class="img-cardapio" loading="lazy">
+                <h3>Macaron Pérola do Atlântico</h3>
+                <p>Macarons de baunilha recheados com ganache azul-claro e uma pérola de açúcar.</p>
+                <p class="preco">R$ 14,00</p>
+            </div>
+            <div class="item-cardapio">
+                <img src="img/doce2.jpg" alt="Entremet Baleia Azul" class="img-cardapio" loading="lazy">
+                <h3>Entremet Baleia Azul</h3>
+                <p>Doce espelhado de blueberry com mousse de chocolate branco e base de biscoito.</p>
+                <p class="preco">R$ 22,00</p>
+            </div>
+            <div class="item-cardapio">
+                <img src="img/doce3.jpg" alt="Tartalete de Corais" class="img-cardapio" loading="lazy">
+                <h3>MilkShake de Corais</h3>
+                <p>Sorvete artesanal de baunilha mesclado com calda escura de mirtilo (blueberry) e amora, coberto com chantilly leve como a espuma do mar e pérolas comestíveis.</p>
+                <p class="preco">R$ 16,50</p>
+            </div>
+        </div>
+
+        <!-- SALGADOS TEMÁTICOS -->
+        <div id="salgados" class="conteudo-aba" role="tabpanel">
+            <div class="item-cardapio">
+                <img src="img/salgado1.jpg" alt="Folhado Caranguejo" class="img-cardapio" loading="lazy">
+                <h3>Folhado Caranguejo</h3>
+                <p>Massa folhada crocante moldada em formato de siri com recheio de creme de palmito.</p>
+                <p class="preco">R$ 13,50</p>
+            </div>
+            <div class="item-cardapio">
+                <img src="img/salgado2.jpg" alt="Empada Âncora" class="img-cardapio" loading="lazy">
+                <h3>Medaglione Fendas de Coral</h3>
+                <p>Medaglione artesanal negro (com infusão de tinta de lula) envolto em um molho cremoso de queijo e limão siciliano, finalizado com tomatinhos cereja e folhas de manjericão que simulam pequenos corais.</p>
+                <p class="preco">R$ 15,00</p>
+            </div>
+            <div class="item-cardapio">
+                <img src="img/salgado4.jpg" alt="Pão Tartaruga" class="img-cardapio" loading="lazy">
+                <h3>Pão Tartaruga</h3>
+                <p>Pão brioche artesanal assado em formato de tartaruga recheado com queijo, tomate, alface e frango frito.</p>
+                <p class="preco">R$ 12,00</p>
+            </div>
+        </div>
+
+        <!-- BEBIDAS TEMÁTICAS -->
+        <div id="bebidas" class="conteudo-aba" role="tabpanel">
+            <div class="item-cardapio">
+                <img src="img/bebida1.jpg" alt="Mocha Redemoinho" class="img-cardapio" loading="lazy">
+                <h3>Mocha Redemoinho</h3>
+                <p>Café expresso misturado com calda espessa de chocolate escuro e leite vaporizado.</p>
+                <p class="preco">R$ 11,50</p>
+            </div>
+            <div class="item-cardapio">
+                <img src="img/bebida4.jpg" alt="Pink Sereia Latte" class="img-cardapio" loading="lazy">
+                <h3>Pink Sereia Latte</h3>
+                <p>Bebida quente e aveludada à base de leite de amêndoas, beterraba e especiarias doces.</p>
+                <p class="preco">R$ 14,00</p>
+            </div>
+            <div class="item-cardapio">
+                <img src="img/bebida3.jpg" alt="Cold Brew Iceberg" class="img-cardapio" loading="lazy">
+                <h3>Cold Brew Iceberg</h3>
+                <p>Café extraído a frio por 18 horas, servido com uma esfera de gelo translúcida.</p>
+                <p class="preco">R$ 13,00</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Avaliações -->
+    <section id="avaliacoes" class="section" role="tabpanel">
+        <h2>Sinalizações dos Navegantes</h2>
+        <div class="avaliacoes-container">
+            
+            <form id="formAvaliacao" class="formulario-avaliacao" novalidate>
+                <div class="form-group">
+                    <label for="nome">Nome do Tripulante:</label>
+                    <input type="text" id="nome" required maxlength="60" placeholder="Ex: Felipe Silveira">
+                </div>
+                <div class="form-group">
+                    <label for="nota">Classificação:</label>
+                    <select id="nota">
+                        <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐ (Excelente)</option>
+                        <option value="⭐⭐⭐⭐">⭐⭐⭐⭐ (Muito Bom)</option>
+                        <option value="⭐⭐⭐">⭐⭐⭐ (Regular)</option>
+                        <option value="⭐⭐">⭐⭐ (Insuficiente)</option>
+                        <option value="⭐">⭐ (Crítico)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="comentario">Relato da Experiência:</label>
+                    <textarea id="comentario" rows="4" required maxlength="500" placeholder="Escreva aqui sua opinião sobre nossos sabores..."></textarea>
+                </div>
+                <button type="submit" class="btn-enviar">Registrar Avaliação</button>
+                <p id="mensagemSucesso" class="mensagem-sucesso" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="lista-avaliacoes" id="containerComentarios" aria-live="polite">
+                <!-- Injetado dinamicamente pelo JavaScript -->
+            </div>
+
+        </div>
+    </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Claus Coffee - Projeto Desenvolvido para o 3º Ano do Ensino Médio Técnico em T.I.</p>
+    </footer>
+
+    <script src="js.js"></script>
+</body>
+</html>
